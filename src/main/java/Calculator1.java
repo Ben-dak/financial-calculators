@@ -15,7 +15,6 @@ public class Calculator1 {
 
         int n = years * 12;
         double i = annualRate / 12;
-
         double monthlyPayment = principal * (i * Math.pow(1+i, n)) / (Math.pow(1+i, n) - 1);
         double totalInterest = (monthlyPayment * n) - principal;
 
